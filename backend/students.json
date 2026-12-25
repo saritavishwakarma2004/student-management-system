@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Nick",
+    "rollNo": "cs43",
+    "email": "nick@1234",
+    "course": "b.tech",
+    "year": "2nd Year",
+    "phone": "3698521478"
+  },
+  {
+    "id": 2,
+    "name": "jkjhn",
+    "rollNo": "cs45",
+    "email": "ghj@gmail.com",
+    "course": "civil",
+    "year": "1st Year",
+    "phone": "1256398475"
+  }
+]
